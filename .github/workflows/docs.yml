@@ -77,7 +77,7 @@ jobs:
       - name: Disable Jekyll
         run: touch docs/manual/_build/html/.nojekyll
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: docs/manual/_build/html
 
